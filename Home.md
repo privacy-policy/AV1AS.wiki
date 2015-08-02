@@ -1,2 +1,2 @@
-* [Escopo original](//github.com/privacy-policy/AV1AS/wiki/Escopo-original)
-* [Mudanças propostas](https://github.com/privacy-policy/AV1AS/wiki/Mudan%C3%A7as-propostas)
+* [Requisitos iniciais](//github.com/privacy-policy/AV1AS/wiki/Requisitos-iniciais)
+* [Requisitos propostos](https://github.com/privacy-policy/AV1AS/wiki/Requisitos-propostos)
