@@ -18,7 +18,7 @@
 * pesquisarCarro();
 * buscarCarro(String chassi);
 
-### Entidade Motocicleta
+### Motocicleta
 * **chassi**: String
 * **montadora**: String
 * **modelo**: String
@@ -33,7 +33,7 @@
 * pesquisarMoto();
 * buscarMoto(String chassi);
 
-### Entidade Loja
+### Loja
 * **endereco**: String
 * **nome**: String
 * **estoqueCarros**: Carro[]
